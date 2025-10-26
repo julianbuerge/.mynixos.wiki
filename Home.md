@@ -30,7 +30,7 @@ You'll be prompted to enter the wifi password. Enter it, hit enter, and you shou
 You can see all your saved networks with
 ```
 nmcli con show
-``
+```
 
 ## Connecting to a bluetooth device
 Open a terminal and do `bluetoothctl`. Then do
