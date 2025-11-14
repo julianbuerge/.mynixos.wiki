@@ -6,6 +6,7 @@ Since the configuration aims to be minimal many things are done through the term
 - [Wifi](#connecting-to-wifi)
 - [Bluetooth](#connecting-to-a-bluetooth-device)
 - [Android](#connecting-an-android-device-via-usb)
+- [Brightness](#brightness)
 
 
 ## Startup, shutdown etc.
@@ -58,3 +59,10 @@ To unmount do
 ```
 fusermount -u mountpoint
 ```
+
+## Brightness
+To increase the backlight brightness do
+```
+brightnessctl set 10%+
+```
+and analogously for decreasing it.
