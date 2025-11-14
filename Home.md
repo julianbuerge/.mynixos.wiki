@@ -61,7 +61,7 @@ fusermount -u mountpoint
 ```
 
 ## Brightness
-To increase the backlight brightness do
+If you have brightness control keys those should work. Otherwise you can increase the backlight brightness with
 ```
 brightnessctl set 10%+
 ```
